@@ -1,7 +1,7 @@
 # DBT-Final-Project-PilotDB-2
 An enhanced version of PilotDB by: https://github.com/uiuc-kang-lab/PilotDB
 
-We aim to solve some of the issues with the original PilotDB implementation as acknowledged by the original authors. More on these improvements can be found in our [fixes readme](our-fixes/our-fixes.md).
+We aim to solve some of the issues with the original PilotDB implementation as acknowledged by the original authors. More on these improvements can be found in our [fixes readme](our-fixes/our_fixes.md).
 
 Our adjusted version of PilotDB can be installed in the same way as the original as per the author's readme: [PilotDB-original readme](PilotDB-original/README.md).
 
