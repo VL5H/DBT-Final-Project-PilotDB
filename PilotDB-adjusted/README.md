@@ -3,7 +3,7 @@ An enhanced version of PilotDB by: https://github.com/uiuc-kang-lab/PilotDB
 
 We aim to solve some of the issues with the original PilotDB implementation as acknowledged by the original authors. More on these improvements can be found in our [fixes readme](our-fixes/our_fixes.md).
 
-Our adjusted version of PilotDB can be installed in the same way as the original as per the author's readme: [PilotDB-original readme]([DBT-Final-Project-PilotDB/PilotDB-original/README.md](https://github.com/VL5H/DBT-Final-Project-PilotDB/tree/main/PilotDB-original#readme)).
+Our adjusted version of PilotDB can be installed in the same way as the original as per the author's readme: [PilotDB-original readme](https://github.com/VL5H/DBT-Final-Project-PilotDB/tree/main/PilotDB-original#readme).
 
 All of our fixes were tested via the TPC-H dataset, specifically this [version](https://github.com/aleaugustoplus/tpch-data). 
 
